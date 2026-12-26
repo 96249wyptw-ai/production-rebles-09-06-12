@@ -41,3 +41,10 @@ Design der Live-Seite (WordPress/Divi) übernommen: weißer Grund, Lila `#b94ce8
 - Ablauf Schritt 4: Bubble „Wiederholbare Qualität“
 - Handschrift-Schrift Caveat lokal in `assets/fonts/` (OFL)
 - Beide Formulare nutzen denselben Web3Forms Access Key (Ziel: productionrebels@wojcon.de), eingetragen in `index.html`
+
+## Termine („Nächste Treffen“)
+
+- Gepflegt wird nur `termine.json` in diesem Repo. `termine.php` auf dem IONOS-Webspace holt sie alle 6 Stunden ab; ein erneuter Upload ist nicht nötig.
+- Felder: `titel`, `start`, `ende` (`JJJJ-MM-TTThh:mm`, Bonner Zeit), `ort`, `link` (https). Vergangene Termine verschwinden selbst, angezeigt werden die nächsten 5.
+- Klappt der Abruf nicht, bleibt der letzte gültige Stand online.
+- Neue Termine kommen nur nach Auswahl durch Jörg in `termine.json`, nie automatisch.

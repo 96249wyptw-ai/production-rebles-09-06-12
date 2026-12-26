@@ -270,7 +270,7 @@ button,input,textarea,select{font-variant-numeric:lining-nums}
 .q{font-family:Raleway,Helvetica,Arial,sans-serif;font-size:64px;line-height:.8;color:var(--purple)}
 .card h4{font-family:Raleway,Helvetica,Arial,sans-serif;font-size:19px;margin-top:16px}
 .cust{text-align:center;padding:34px 24px}.cust h3{font-size:clamp(22px,2.6vw,30px)}.cust p{margin-top:4px}
-.ev{list-style:none;margin-top:10px}.ev li{border-bottom:1px solid var(--line);padding:8px 0;font-size:14px;line-height:1.5;color:var(--muted)}.ev li b{display:block;color:var(--ink)}.ev .d{font-weight:900;color:var(--purple);font-size:12.5px;text-transform:uppercase;letter-spacing:.4px}
+.ev{list-style:none;margin-top:10px}.ev li{border-bottom:1px solid var(--line);padding:8px 0;font-size:14px;line-height:1.5;color:var(--muted)}.ev li b{display:block;color:var(--ink)}.ev li b a{color:inherit}.ev .d{font-weight:900;color:var(--purple);font-size:12.5px;text-transform:uppercase;letter-spacing:.4px}
 .cust{display:flex;flex-direction:column;text-align:left}.cust h3{font-size:24px}.cust .what{color:var(--ink);font-weight:700;font-size:13px;text-transform:uppercase;letter-spacing:.5px;margin-top:2px}.cust .lk{margin-top:auto;padding-top:14px;font-size:14px}.cust .lk a{font-weight:700}
 .prt{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:34px;text-align:left}
 .soon{font-size:11.5px;font-weight:900;text-transform:uppercase;letter-spacing:.4px;color:var(--purple);border:1.5px solid var(--purple);border-radius:100px;padding:0 10px;white-space:nowrap}
@@ -651,11 +651,11 @@ header nav{display:none;position:absolute;top:100%;left:0;right:0;background:var
 <div class="card"><h3>WFEG Rheinbach</h3><p>Die Wirtschaftsförderung der Stadt Rheinbach – Ansprechpartner für Unternehmen, Gründer und Investoren und Betreiber des Gründer- und Technologiezentrums (GTZ).</p><p><a href="https://www.wfeg-rheinbach.de/" target="_blank" rel="noopener"><b>wfeg-rheinbach.de →</b></a></p></div>
 </div>
 <div class="card ntt"><h3>Nächste Treffen</h3><ul class="ev" id="ev">
-<li data-end="2026-12-02T10:30"><span class="d">Mi 02.12.2026 · 9:30 Uhr</span><b>Startup X Community Breakfast</b>Digital Hub, CITYHUB Bonn</li>
-<li data-end="2026-12-11T20:00"><span class="d">Fr 11.12.2026 · 17:00 Uhr</span><b>Weihnachtsfeier „Happy HUBsmas“</b>Digital Hub, CITYHUB Bonn</li>
-<li data-end="2027-01-26T20:00"><span class="d">Di 26.01.2027 · 17:00 Uhr</span><b>Digital Health Meetup</b>Digital Hub, CITYHUB Bonn</li>
-<li data-end="2027-03-04T20:00"><span class="d">Do 04.03.2027 · 12:00 Uhr</span><b>Female Founders Venture Summit 2027</b>Digital Hub, CITYHUB Bonn</li>
-<li><span class="d">Jeden 1. Mittwoch im Monat</span><b>Startup X Community Breakfast</b>Digital Hub / LevelHub, CITYHUB Bonn</li>
+<li data-end="2027-01-26T18:00"><span class="d">Di 26.01.2027 · 16:00 Uhr</span><b><a href="https://www.eventbrite.de/e/digital-health-meetup-tickets-2004943712616" target="_blank" rel="noopener">Digital Health Meetup</a></b>Digital Hub, CITYHUB Bonn</li>
+<li data-end="2027-02-03T10:30"><span class="d">Mi 03.02.2027 · 9:30 Uhr</span><b><a href="https://digitaler-hub-region-bonn-ag-fzrg.vivenushop.com/section/startup-breakfast-xq8j" target="_blank" rel="noopener">Startup X Community Breakfast</a></b>Digital Hub, CITYHUB Bonn</li>
+<li data-end="2027-02-23T11:30"><span class="d">Di 23.02.2027 · 10:00 Uhr</span><b><a href="https://digitaler-hub-region-bonn-ag-fzrg.vivenushop.com/" target="_blank" rel="noopener">Pitch Practice X Sparkasse</a></b>Digital Hub, CITYHUB Bonn</li>
+<li data-end="2027-03-03T10:30"><span class="d">Mi 03.03.2027 · 9:30 Uhr</span><b><a href="https://digitaler-hub-region-bonn-ag-fzrg.vivenushop.com/section/startup-breakfast-xq8j" target="_blank" rel="noopener">Startup X Community Breakfast</a></b>Digital Hub, CITYHUB Bonn</li>
+<li data-end="2027-03-04T20:00"><span class="d">Do 04.03.2027 · 12:00 Uhr</span><b><a href="https://vivenu.com/event/female-founders-venture-summit-5obnli" target="_blank" rel="noopener">Female Founders Venture Summit 2027</a></b>Digital Hub, CITYHUB Bonn</li>
 </ul><p class="more"><a href="https://www.digitalhub.de/events/eventkalender-intern" target="_blank" rel="noopener">Alle Termine: Digital Hub &amp; LevelHub →</a> · <a href="https://www.wfeg-rheinbach.de/aktuelles/veranstaltungen" target="_blank" rel="noopener">WFEG Rheinbach →</a></p>
 <p class="pdf"><b>Zum Mitnehmen:</b> <a href="assets/Produktschmiede-Production-Rebels.pdf" download>Produktschmiede als PDF →</a></p></div>
 </div>
@@ -816,7 +816,19 @@ m.textContent="Wird gesendet …";
 fetch(f.action,{method:"POST",headers:{"Accept":"application/json"},body:new FormData(f)}).then(function(r){return r.json()}).then(function(d){
 if(d.success){f.reset();f.classList.remove("open");m.textContent="Danke! Deine Nachricht ist angekommen – wir melden uns."}else{m.textContent="Das hat nicht geklappt. Bitte schreib uns an productionrebels@wojcon.de."}
 }).catch(function(){m.textContent="Das hat nicht geklappt. Bitte schreib uns an productionrebels@wojcon.de."})});
-var now=Date.now();document.querySelectorAll("#ev li[data-end]").forEach(function(li){if(new Date(li.getAttribute("data-end")).getTime()<now)li.remove();});
+(function(){var ul=document.getElementById("ev"),MAX=5;
+function weg(){var now=Date.now();ul.querySelectorAll("li[data-end]").forEach(function(li){if(new Date(li.getAttribute("data-end")).getTime()<now)li.remove()})}
+weg();
+/* Termine kommen aus termine.json (GitHub) über termine.php; ohne Antwort bleibt die Liste oben stehen */
+fetch("termine.php",{cache:"no-cache"}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){
+var now=Date.now(),l=(d.termine||[]).filter(function(t){return new Date(t.ende).getTime()>=now}).sort(function(a,b){return a.start<b.start?-1:1}).slice(0,MAX);
+if(!l.length)return;
+ul.textContent="";
+l.forEach(function(t){var p=t.start.split(/[-T:]/),w=["So","Mo","Di","Mi","Do","Fr","Sa"][new Date(Date.UTC(+p[0],p[1]-1,+p[2])).getUTCDay()];
+var li=document.createElement("li"),s=document.createElement("span"),b=document.createElement("b"),a;
+s.className="d";s.textContent=w+" "+p[2]+"."+p[1]+"."+p[0]+" · "+(+p[3])+":"+p[4]+" Uhr";
+if(/^https:\/\//.test(t.link||"")){a=document.createElement("a");a.href=t.link;a.target="_blank";a.rel="noopener";a.textContent=t.titel;b.appendChild(a)}else b.textContent=t.titel;
+li.appendChild(s);li.appendChild(b);li.appendChild(document.createTextNode(t.ort));ul.appendChild(li)})}).catch(function(){})})();
 b.addEventListener("click",function(){var o=h.classList.toggle("open");b.setAttribute("aria-expanded",o?"true":"false")});
 document.querySelectorAll("#nav a").forEach(function(a){a.addEventListener("click",function(){h.classList.remove("open")})});})();
 </script>
